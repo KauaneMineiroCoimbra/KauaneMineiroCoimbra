@@ -1,3 +1,4 @@
+<img width="2048" height="1365" alt="foto floral" src="https://github.com/user-attachments/assets/1a97f8a9-bd82-4ac9-a50b-dc7683c4c8d0" />
 # Olá! Eu sou a Kauane Mineiro Coimbra 👩🏻‍💻
 ### Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedora em formação
 Sou estudante de Análise e Desenvolvimento de Sistemas no Centro Universitário Senac. Estou construindo minha trajetória na área de tecnologia por meio de estudos, projetos acadêmicos e muita prática.
