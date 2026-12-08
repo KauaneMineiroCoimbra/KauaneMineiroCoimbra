@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./foto flora.jpg" width="100%" alt="Capa floral da Kauane">
+  <img src="./foto_floral.jpg" width="100%" alt="Capa floral da Kauane">
 </div>
 
  Olá! Eu sou a Kauane Mineiro Coimbra 👩🏻‍💻
