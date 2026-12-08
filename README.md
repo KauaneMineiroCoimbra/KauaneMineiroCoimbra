@@ -3,8 +3,12 @@
 </div>
 
  Olá! Eu sou a Kauane Mineiro Coimbra 👩🏻‍💻
+ 
  Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedora em formação
-Sou estudante de Análise e Desenvolvimento de Sistemas no Centro Universitário Senac. Estou construindo minha trajetória na área de tecnologia por meio de estudos, projetos acadêmicos e muita prática.
+
+Sou estudante de Análise e Desenvolvimento de Sistemas no Centro Universitário Senac. 
+
+Estou construindo minha trajetória na área de tecnologia por meio de estudos, projetos acadêmicos e muita prática.
 Tenho interesse em desenvolvimento de software e busco aprimorar meus conhecimentos continuamente, explorando novas tecnologias e enfrentando desafios que contribuem para minha evolução profissional.
 
 ---
